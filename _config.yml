@@ -7,6 +7,7 @@
 
 # Site Settings
 title                    : "Jingze Wu"
+url                      : "https://jingzewu.com"
 description              :
 repository               : "falonss703/wujz.github.io"
 google_scholar_stats_use_cdn : true

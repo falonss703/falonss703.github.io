@@ -19,52 +19,31 @@ redirect_from:
 
 Hi, I am Jingze Wu. I graduated from [Sun Yat-sen University](https://www.sysu.edu.cn/) with a Master's degree in Electronic and Information Engineering, supervised by Professor Hongbo Chen. Now, I am a Research Assistant at [Centre for Artificial Intelligence and Robotics](https://www.cair-cas.org.hk/), [Hong Kong Institute of Science & Innovation](https://www.hkisi.cas.cn/), [Chinese Academy of Sciences](https://english.cas.cn/), supervised by Assistant Professor Fei Zhu.
 
-💡 **Research Interests**
+**Research Interests**
+{: .subhead}
 
 My research seeks to build robust and generalizable multimodal intelligence, which will give robots truly smart brains that can perceive, reason, and interact with the physical world seamlessly. By bridging generation and understanding, I aim to enable AI systems to learn from limited data, continuously evolve through interaction, and generalize across diverse real-world scenarios. Specifically, I focus on:
 
 - **Efficient Fine-Tuning**: Introducing causal priors and physical laws to maximize model training results and learning generalization with limited data
 - **Agent Harness**: Self-evolving agents
 - **Embodied AI**: Unified generation-understanding model for robot
+{: .interests}
 
 Do not hesitate to drop me an email for any possible idea if you are interested in these directions!
 
-# 🔥 News
+# News
 
-<style>
-.news-scroll {
-  max-height: 14.4em;     /* 10 lines × 1.6em line height */
-  line-height: 1.6em;
-  overflow-y: auto;
-  padding-right: 10px;
-  margin-bottom: 1em;
-  border-left: 4px solid #eee;
-  padding-left: 10px;
-}
-/* Optional scrollbar style for WebKit (Chrome, Safari) */
-.news-scroll::-webkit-scrollbar {
-  width: 6px;
-}
-.news-scroll::-webkit-scrollbar-thumb {
-  background: rgba(0, 0, 0, 0.2);
-  border-radius: 4px;
-}
-.news-scroll::-webkit-scrollbar-track {
-  background: transparent;
-}
-</style>
 <div class="news-scroll">
-
-∙ 2026/08: One paper is accepted by EAAI JCR Q1.<br />
-∙ 2026/06: One paper is accepted by ECCV 2026.<br />
-∙ 2026/02: Two papers are accepted by CVPR 2026.<br />
-∙ 2025/11: One paper is accepted by AAAI 2026.<br />
-∙ 2025/04: One paper is accepted by IJCAI 2025.<br />
-
-
+<ul class="news-list">
+  <li><time datetime="2026-08">2026/08</time><span>One paper is accepted by EAAI JCR Q1.</span></li>
+  <li><time datetime="2026-06">2026/06</time><span>One paper is accepted by ECCV 2026.</span></li>
+  <li><time datetime="2026-02">2026/02</time><span>Two papers are accepted by CVPR 2026.</span></li>
+  <li><time datetime="2025-11">2025/11</time><span>One paper is accepted by AAAI 2026.</span></li>
+  <li><time datetime="2025-04">2025/04</time><span>One paper is accepted by IJCAI 2025.</span></li>
+</ul>
 </div>
 
-# 👨‍🎓 Education
+# Education
 {: #education }
 
 - **M.Eng. in Electronic and Information Engineering, [Sun Yat-sen University](https://www.sysu.edu.cn/)**  
@@ -75,148 +54,165 @@ Do not hesitate to drop me an email for any possible idea if you are interested 
 - **B.Sc. in Applied Statistics, [Northeastern University](http://english.neu.edu.cn/)**  
   Thesis: Research on The Random Error Modeling for Gyro
 
-# 💻 Work Experience
+# Work Experience
 {: #work }
 
 - **Research Assistant, [Centre for Artificial Intelligence and Robotics](https://www.cair-cas.org.hk/), Hong Kong Institute of Science & Innovation, Chinese Academy of Sciences**
 
-# 📝 Publications
+# Publications
 {: #publication }
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EAAI 2026</div><img src='images/publications/eaai_2026.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EAAI 2026</div><img src='images/publications/eaai_2026.png' alt="Overview figure: Causality-inspired kinematics-constrained adversarial trajectory generation for swarm intention recognition" loading="lazy"></div></div>
   <div class='paper-box-text' markdown="1">
-  
+
   **Causality-inspired kinematics-constrained adversarial trajectory generation for swarm intention recognition**
-  
+
   Guanjun Wang, **Jingze Wu**, Hongbo Chen$^{\ast}$
+  {: .paper-authors}
 
   [Engineering Applications of Artificial Intelligence](https://www.sciencedirect.com/journal/engineering-applications-of-artificial-intelligence), 2026
-  
-  [[Paper]](https://doi.org/10.1016/j.engappai.2026.116123)
-  
+  {: .paper-venue}
+
+  [<i class="fas fa-file-pdf" aria-hidden="true"></i> Paper](https://doi.org/10.1016/j.engappai.2026.116123)
+  {: .paper-links}
+
   </div>
   </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026</div><img src='images/publications/cvpr_2026_beyond.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026</div><img src='images/publications/cvpr_2026_beyond.png' alt="Overview figure: Beyond Perceptual Shortcuts: Causal-Inspired Debiasing Optimization for Generalizable Video Reasoning in Lightweight MLLMs" loading="lazy"></div></div>
   <div class='paper-box-text' markdown="1">
-  
+
   **Beyond Perceptual Shortcuts: Causal-Inspired Debiasing Optimization for Generalizable Video Reasoning in Lightweight MLLMs**
-  
+
   **Jingze Wu**, Quan Zhang$^{\ast}$, Hongfei Suo, Zeqiang Cai, Hongbo Chen$^{\ast}$
+  {: .paper-authors}
 
   [The IEEE/CVF Conference on Computer Vision and Pattern Recognition](https://cvpr.thecvf.com/), 2026
-  
-  [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_Beyond_Perceptual_Shortcuts_Causal-Inspired_Debiasing_Optimization_for_Generalizable_Video_Reasoning_CVPR_2026_paper.pdf)[[Code]](https://github.com/falonss703/VideoThinker)
-  
+  {: .paper-venue}
+
+  [<i class="fas fa-file-pdf" aria-hidden="true"></i> Paper](https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_Beyond_Perceptual_Shortcuts_Causal-Inspired_Debiasing_Optimization_for_Generalizable_Video_Reasoning_CVPR_2026_paper.pdf) [<i class="fab fa-github" aria-hidden="true"></i> Code](https://github.com/falonss703/VideoThinker)
+  {: .paper-links}
+
   </div>
   </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026</div><img src='images/publications/cvpr_2026_view.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026</div><img src='images/publications/cvpr_2026_view.png' alt="Overview figure: View-Aware Semantic Alignment for Aerial-Ground Person Re-Identification" loading="lazy"></div></div>
   <div class='paper-box-text' markdown="1">
-  
+
   **View-Aware Semantic Alignment for Aerial-Ground Person Re-Identification**
-  
+
   Quan Zhang$\dagger$, Zeqiang Cai$\dagger$, Peiming Zhao, **Jingze Wu**, Cailun Wu, Hongbo Chen, Jianhuang Lai$^{\ast}$
+  {: .paper-authors}
 
   [The IEEE/CVF Conference on Computer Vision and Pattern Recognition](https://cvpr.thecvf.com/), 2026
-  
-  [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_View-Aware_Semantic_Alignment_for_Aerial-Ground_Person_Re-Identification_CVPR_2026_paper.pdf)[[Code]](https://github.com/Cat-Zero/ViSA)
-  
+  {: .paper-venue}
+
+  [<i class="fas fa-file-pdf" aria-hidden="true"></i> Paper](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_View-Aware_Semantic_Alignment_for_Aerial-Ground_Person_Re-Identification_CVPR_2026_paper.pdf) [<i class="fab fa-github" aria-hidden="true"></i> Code](https://github.com/Cat-Zero/ViSA)
+  {: .paper-links}
+
   </div>
   </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/publications/arxiv_2604_19218.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--pending">Under Review</div><img src='images/publications/arxiv_2604_19218.png' alt="Overview figure: Thinking Before Matching: A Reinforcement Reasoning Paradigm Towards General Person Re-Identification" loading="lazy"></div></div>
   <div class='paper-box-text' markdown="1">
-  
+
   **Thinking Before Matching: A Reinforcement Reasoning Paradigm Towards General Person Re-Identification**
-  
+
   Quan Zhang$\dagger$, **Jingze Wu$\dagger$** (Student first author), Jialong Wang, Xiaohua Xie, Jianhuang Lai$^{\ast}$, Hongbo Chen$^{\ast}$
+  {: .paper-authors}
 
   arXiv preprint arXiv:2604.19218, 2026
-  
-  [[Paper]](https://arxiv.org/abs/2604.19218)
-  
+  {: .paper-venue}
+
+  [<i class="fas fa-file-pdf" aria-hidden="true"></i> Paper](https://arxiv.org/abs/2604.19218)
+  {: .paper-links}
+
   </div>
   </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2026</div><img src='images/publications/aaai_2026.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2026</div><img src='images/publications/aaai_2026.png' alt="Overview figure: Primary visual cortex inspired point cloud analysis framework" loading="lazy"></div></div>
   <div class='paper-box-text' markdown="1">
-  
+
   **Primary visual cortex inspired point cloud analysis framework**
-  
+
   Jisheng Dang$\dagger$, Delin Deng$\dagger$, Bimei Wang, **Jingze Wu**, Hui Zhang, Haijiang Li, Jingmei Jiao, Dengyue Pan, Mangang Xie, Jizhao Liu$^{\ast}$
+  {: .paper-authors}
 
   [Proceedings of the AAAI Conference on Artificial Intelligence](https://aaai.org/conference/aaai/aaai-26/), 40(5), 3506-3514, 2026
-  
-  [[Paper]](https://ojs.aaai.org/index.php/AAAI/article/view/37348)
-  
+  {: .paper-venue}
+
+  [<i class="fas fa-file-pdf" aria-hidden="true"></i> Paper](https://ojs.aaai.org/index.php/AAAI/article/view/37348)
+  {: .paper-links}
+
   </div>
   </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026</div><img src='images/publications/eccv_2026_twgrpo.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026</div><img src='images/publications/eccv_2026_twgrpo.png' alt="Overview figure: Reinforcing Video Reasoning with Focused Thinking" loading="lazy"></div></div>
   <div class='paper-box-text' markdown="1">
-  
+
   **Reinforcing Video Reasoning with Focused Thinking**
-  
+
   Jisheng Dang$\dagger$, **Jingze Wu$\dagger$** (Student first author), Teng Wang$^{\ast}$, Xuanhui Lin, Nannan Zhu, Hongbo Chen, Wei-Shi Zheng, Meng Wang, Tat-Seng Chua
+  {: .paper-authors}
 
   [The 19th European Conference on Computer Vision](https://eccv.ecva.net/), 2026
-  
-  [[Paper]](https://arxiv.org/abs/2505.24718)[[Code]](https://github.com/longmalongma/TW-GRPO)
-  
+  {: .paper-venue}
+
+  [<i class="fas fa-file-pdf" aria-hidden="true"></i> Paper](https://arxiv.org/abs/2505.24718) [<i class="fab fa-github" aria-hidden="true"></i> Code](https://github.com/longmalongma/TW-GRPO)
+  {: .paper-links}
+
   </div>
   </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCAI 2025</div><img src='images/publications/ijcai_2025.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCAI 2025</div><img src='images/publications/ijcai_2025.png' alt="Overview figure: Diff-LMM: Diffusion Teacher-Guided Spatio-Temporal Perception for Video Large Multimodal Models" loading="lazy"></div></div>
   <div class='paper-box-text' markdown="1">
-  
+
   **Diff-LMM: Diffusion Teacher-Guided Spatio-Temporal Perception for Video Large Multimodal Models**
-  
+
   Jisheng Dang$\dagger$, Ligen Chen$\dagger$, **Jingze Wu**, Ronghao Lin, Bimei Wang, Yun Wang, Liting Wang, Nannan Zhu, Teng Wang$^{\ast}$
+  {: .paper-authors}
 
   [The 34th International Joint Conference on Artificial Intelligence](https://ijcai-25.org/), 873-881, 2025
-  
-  [[Paper]](https://www.ijcai.org/proceedings/2025/0098.pdf)
-  
+  {: .paper-venue}
+
+  [<i class="fas fa-file-pdf" aria-hidden="true"></i> Paper](https://www.ijcai.org/proceedings/2025/0098.pdf)
+  {: .paper-links}
+
   </div>
   </div>
   
 
-# 🎖️ Awards
+# Awards
 {: #award }
 
-- "HUAWEI Cup" the 21st China Post-Graduate Mathematical Contest in Modeling - **Second Prize** (2024)
-- The First-Class Postgraduate Scholarship (2023)
-- The 22nd National Collegiate Robotics Competition ROBOCON 2023 - **Second Prize** (2023)
-- Science and Technology Star, College of Sciences, Northeastern University (2022)
-- The 21st National Collegiate Robotics Competition ROBOCON 2022 - **Runner-up** (2022)
-- The 21st National Collegiate Robotics Competition ROBOCON 2022 - Quadruped Robot - **Third Prize** (2022)
-- The 20th National Collegiate Robotics Competition ROBOCON 2021 - **First Prize** (2021)
+<ul class="award-list">
+  <li><span>"HUAWEI Cup" the 21st China Post-Graduate Mathematical Contest in Modeling - <strong>Second Prize</strong></span><span class="award-year">2024</span></li>
+  <li><span>The First-Class Postgraduate Scholarship</span><span class="award-year">2023</span></li>
+  <li><span>The 22nd National Collegiate Robotics Competition ROBOCON 2023 - <strong>Second Prize</strong></span><span class="award-year">2023</span></li>
+  <li><span>Science and Technology Star, College of Sciences, Northeastern University</span><span class="award-year">2022</span></li>
+  <li><span>The 21st National Collegiate Robotics Competition ROBOCON 2022 - <strong>Runner-up</strong></span><span class="award-year">2022</span></li>
+  <li><span>The 21st National Collegiate Robotics Competition ROBOCON 2022 - Quadruped Robot - <strong>Third Prize</strong></span><span class="award-year">2022</span></li>
+  <li><span>The 20th National Collegiate Robotics Competition ROBOCON 2021 - <strong>First Prize</strong></span><span class="award-year">2021</span></li>
+</ul>
 
-# 🤖 Competitions
+# Competitions
 {: #projects }
 
 ## ROBOCON National Robot Competition (2021-2023)
 
-- Implemented a multi-sensor fusion system via an inertial navigation module (IMU \& wheel odometry) while using tightly coupled LiDAR data to correct for cumulative drift.
+- Implemented a multi-sensor fusion system via an inertial navigation module (IMU & wheel odometry) while using tightly coupled LiDAR data to correct for cumulative drift.
 - Designed and deployed the complete human-robot interaction pipeline, from low-level RF communication module to a high-level Android GUI
 
 **Awards**: First Prize (2021), Runner-up (2022), Second Prize (2023)
 
-<div style="display: flex; justify-content: space-around; flex-wrap: wrap; margin: 20px 0;">
-  <div style="flex: 1; min-width: 250px; margin: 10px; text-align: center;">
-    <img src="images/image2.gif" alt="ROBOCON Demo 1" style="width: 100%; max-width: 350px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-  </div>
-  <div style="flex: 1; min-width: 250px; margin: 10px; text-align: center;">
-    <img src="images/image1.gif" alt="ROBOCON Demo 2" style="width: 100%; max-width: 350px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-  </div>
-  <div style="flex: 1; min-width: 250px; margin: 10px; text-align: center;">
-    <img src="images/image3.gif" alt="ROBOCON Demo 3" style="width: 100%; max-width: 350px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-  </div>
+<div class="media-row">
+  <img src="images/image2.gif" alt="ROBOCON Demo 1" loading="lazy">
+  <img src="images/image1.gif" alt="ROBOCON Demo 2" loading="lazy">
+  <img src="images/image3.gif" alt="ROBOCON Demo 3" loading="lazy">
 </div>
 
-# 🕴️ Academic Services
+# Academic Services
 {: #service }
 
 - Conference Reviewer

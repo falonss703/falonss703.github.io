@@ -12,6 +12,9 @@ main:
   - title: "Award"
     url: "#award"
 
+  - title: "Competition"
+    url: "#projects"
+
   - title: "Service"
     url: "#service"
 

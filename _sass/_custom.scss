@@ -1,0 +1,333 @@
+/* ==========================================================================
+   Site refinements
+   Keeps the existing look (white page, navy accent, emoji section heads,
+   left profile column) and tightens type, spacing and the publication list.
+   ========================================================================== */
+
+$navy        : #00369f;   // existing badge colour
+$navy-ink    : #224b8d;   // existing link colour
+$navy-tint   : #f3f6fc;
+$ink         : #2f3438;
+$muted       : #6b7378;
+$rule        : #e6e9ec;
+
+/* ---------- Base type & links ---------- */
+
+.page__content {
+  color: $ink;
+  line-height: 1.7;
+
+  a {
+    color: $navy-ink;
+    text-decoration: underline;
+    text-decoration-color: rgba($navy-ink, 0.3);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+    transition: color 0.15s ease, text-decoration-color 0.15s ease;
+
+    &:hover {
+      color: $navy;
+      text-decoration-color: currentColor;
+    }
+  }
+
+  strong { color: #1d2124; }
+
+  h1 {
+    margin-top: 2.2em;
+    margin-bottom: 0.9em;
+    padding-bottom: 0.45em;
+    font-size: 1.45em;
+    letter-spacing: -0.005em;
+    color: #1d2124;
+    border-bottom: 1px solid $rule;
+    position: relative;
+
+    &:after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -1px;
+      width: 2.2em;
+      height: 2px;
+      background: $navy;
+    }
+  }
+
+  .subhead {
+    margin: 1.4em 0 0.4em;
+    font-size: 0.82em;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    strong { color: $navy; }
+  }
+
+  h2 {
+    margin-top: 1.4em;
+    font-size: 1.1em;
+    color: #1d2124;
+  }
+
+  ul li { margin-bottom: 0.35em; }
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid $navy;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ---------- Masthead ---------- */
+
+.greedy-nav {
+  a { color: $muted; }
+  a:hover { color: $navy; }
+  .visible-links a:before { background: $navy; height: 2px; }
+  .visible-links li:first-child a { color: #1d2124; }
+  button { background-color: $navy; }
+}
+
+/* ---------- Sidebar avatar: true circle, no stretching ---------- */
+
+.author__avatar img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: 50% 35%;
+  border-radius: 6px;
+  border: 0;
+  padding: 0;
+
+  @include breakpoint($large) {
+    width: 100%;
+    max-width: 200px;
+    border-radius: 8px;
+    box-shadow: 0 10px 24px -14px rgba(0, 0, 0, 0.45);
+  }
+}
+
+.author__name { color: #1d2124; }
+.author__bio  { color: $muted; }
+
+/* ---------- Research interests ---------- */
+
+.page__content .interests {
+  list-style: none;
+  margin: 0.4em 0 1.2em;
+  padding: 0;
+  border-left: 2px solid $navy;
+
+  li {
+    margin: 0;
+    padding: 0.2em 0 0.2em 1em;
+  }
+}
+
+/* ---------- News ---------- */
+
+.news-scroll {
+  max-height: 15em;
+  overflow-y: auto;
+  margin: 0 0 1em;
+  padding: 0.2em 0.6em 0.2em 0;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 0, 0, 0.2) transparent;
+
+  &::-webkit-scrollbar { width: 6px; }
+  &::-webkit-scrollbar-thumb { background: rgba(0, 0, 0, 0.2); border-radius: 4px; }
+  &::-webkit-scrollbar-track { background: transparent; }
+}
+
+.page__content .news-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  li {
+    display: grid;
+    grid-template-columns: 5.2em 1fr;
+    gap: 0.9em;
+    margin: 0;
+    padding: 0.3em 0;
+    line-height: 1.55;
+    border-bottom: 1px dashed $rule;
+
+    &:last-child { border-bottom: 0; }
+  }
+
+  time {
+    color: $navy;
+    font-variant-numeric: tabular-nums;
+    font-weight: bold;
+    font-size: 0.92em;
+    letter-spacing: 0.02em;
+  }
+}
+
+/* ---------- Publications ---------- */
+
+.paper-box {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.1em;
+  padding: 1.8em 0;
+  border-bottom: 1px solid $rule;
+
+  &:last-of-type { border-bottom: 0; }
+
+  @include breakpoint($medium) {
+    grid-template-columns: minmax(0, 32%) minmax(0, 1fr);
+    gap: 1.8em;
+    align-items: start;
+  }
+}
+
+.paper-box-image {
+  position: relative;
+
+  > div {
+    position: relative;
+    aspect-ratio: 16 / 10;
+    background: $navy-tint;
+    border: 1px solid $rule;
+    border-radius: 6px;
+    overflow: hidden;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 0.6em;
+    padding-top: 2em;
+    box-sizing: border-box;
+  }
+}
+
+.paper-box:hover .paper-box-image > div {
+  border-color: rgba($navy, 0.35);
+  box-shadow: 0 6px 18px -10px rgba($navy, 0.45);
+}
+
+.badge {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  margin: 0;
+  padding: 0.25em 0.8em;
+  color: #fff;
+  background-color: $navy;
+  border-bottom-right-radius: 6px;
+  font-size: 0.78em;
+  font-weight: bold;
+  letter-spacing: 0.03em;
+  line-height: 1.5;
+
+  &.badge--pending {
+    background-color: $muted;
+  }
+}
+
+.paper-box-text {
+  min-width: 0;
+
+  p { margin: 0 0 0.55em; }
+
+  > p:first-child {
+    font-size: 1.05em;
+    line-height: 1.45;
+  }
+
+  .paper-authors { color: #4a5156; }
+
+  .paper-venue {
+    color: $muted;
+    font-style: italic;
+    a { color: $muted; text-decoration-color: rgba($muted, 0.35); }
+    a:hover { color: $navy; }
+  }
+}
+
+.paper-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin-top: 0.8em !important;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    padding: 0.2em 0.75em;
+    font-size: 0.86em;
+    font-weight: bold;
+    color: $navy-ink;
+    text-decoration: none;
+    border: 1px solid rgba($navy-ink, 0.35);
+    border-radius: 999px;
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+
+    &:hover {
+      color: #fff;
+      background-color: $navy;
+      border-color: $navy;
+    }
+  }
+}
+
+/* ---------- Awards ---------- */
+
+.page__content .award-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  li {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 1em;
+    margin: 0;
+    padding: 0.4em 0;
+    line-height: 1.55;
+    border-bottom: 1px dashed $rule;
+
+    &:last-child { border-bottom: 0; }
+  }
+
+  .award-year {
+    color: $muted;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+}
+
+/* ---------- Competition media ---------- */
+
+.media-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1em;
+  margin: 1.2em 0;
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid $rule;
+  }
+}
+
+/* ---------- Motion preferences ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -17,19 +17,18 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi, I am Jingze Wu. I graduated from [Sun Yat-sen University](https://www.sysu.edu.cn/) with a Master's degree in Electronic and Information Engineering, supervised by Professor Hongbo Chen. Now, I am a Research Assistant at [Centre for Artificial Intelligence and Robotics](https://www.cair-cas.org.hk/), [Hong Kong Institute of Science & Innovation](https://www.hkisi.cas.cn/), [Chinese Academy of Sciences](https://english.cas.cn/), supervised by Assistant Professor Fei Zhu.
+Hi, I am Jingze Wu. I graduated from [Sun Yat-sen University](https://www.sysu.edu.cn/) with a Master's degree in Electronic and Information Engineering, supervised by Professor Hongbo Chen. I am currently a Research Assistant at [Centre for Artificial Intelligence and Robotics](https://www.cair-cas.org.hk/), [Hong Kong Institute of Science & Innovation](https://www.hkisi.cas.cn/), [Chinese Academy of Sciences](https://english.cas.cn/), supervised by Assistant Professor Fei Zhu.
 
 **Research Interests**
 {: .subhead}
 
-My research seeks to build robust and generalizable multimodal intelligence, which will give robots truly smart brains that can perceive, reason, and interact with the physical world seamlessly. By bridging generation and understanding, I aim to enable AI systems to learn from limited data, continuously evolve through interaction, and generalize across diverse real-world scenarios. Specifically, I focus on:
+My long-term goal is to build intelligent agents that can perceive, reason, and interact with the physical world, continuously learning from experience and evolving beyond their existing capabilities. Toward this goal, I seek to understand what models have actually learned and what limits them, addressing the root causes of failure rather than relying on more data alone. My current research focuses on:
 
-- **Efficient Fine-Tuning**: Introducing causal priors and physical laws to maximize model training results and learning generalization with limited data
-- **Agent Harness**: Self-evolving agents
-- **Embodied AI**: Unified generation-understanding model for robot
+- **Diagnosis-Driven Learning**: Understanding why models fail and designing targeted, data-efficient methods to improve their capability and generalization. My previous work explores this through training data ([VideoThinker, CVPR 2026](https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_Beyond_Perceptual_Shortcuts_Causal-Inspired_Debiasing_Optimization_for_Generalizable_Video_Reasoning_CVPR_2026_paper.pdf)) and training signals ([TW-GRPO, ECCV 2026](https://arxiv.org/abs/2505.24718)), with multimodal reasoning as the first testbed.
+- **Recursive Self-Improvement (RSI)**: Enabling agents to autonomously discover their own limitations, develop solutions, and continuously improve through interaction. *[Coming soon]*
 {: .interests}
 
-Do not hesitate to drop me an email for any possible idea if you are interested in these directions!
+I am actively seeking research collaborations. If you share similar interests or have ideas to discuss, feel free to [drop me an email](mailto:jingzewu1@gmail.com)!
 
 # News
 

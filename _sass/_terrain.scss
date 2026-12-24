@@ -1,0 +1,58 @@
+/* ==========================================================================
+   Contour map above the bio (drawn by assets/js/terrain.js)
+   The canvas is a little taller than the space it reserves; the surplus
+   dissolves into the page and is gone before the first line of text.
+   ========================================================================== */
+
+$terrain-height        : 136px;
+$terrain-height-short  : 104px;  // laptop-height windows
+$terrain-height-mobile : 92px;
+
+.terrain {
+  position: relative;
+  z-index: -1;
+  height: $terrain-height;
+  pointer-events: none;
+
+  canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: $terrain-height + 24px;
+    -webkit-mask-image: linear-gradient(#000 70%, transparent 93%);
+    mask-image: linear-gradient(#000 70%, transparent 93%);
+  }
+
+  @media (max-height: 800px) {
+    height: $terrain-height-short;
+    canvas { height: $terrain-height-short + 24px; }
+  }
+
+  @media (max-width: 600px) {
+    height: $terrain-height-mobile;
+    canvas { height: $terrain-height-mobile + 18px; }
+  }
+}
+
+.no-js .terrain { display: none; }
+
+/* "Homepage" returns to the very top, map included */
+.js #about-me {
+  position: relative;
+  top: -$terrain-height;
+}
+
+@media print {
+  .terrain { display: none; }
+}
+
+/* Section being read (assets/js/nav-section.js); reuses the theme's hover underline */
+.greedy-nav .visible-links .is-here a {
+  color: #1d2124;
+
+  &:before {
+    -webkit-transform: scaleX(1);
+    transform: scaleX(1);
+  }
+}
